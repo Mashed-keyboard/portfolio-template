@@ -7723,7 +7723,7 @@ if (IS_DEV) {
             </div>
           </div>
           <div class="settings-row settings-row-dropdown">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#11998e,#38ef7d);">🌐</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#000000,#ffd447);">🌐</div>
             <span class="settings-row-label">Language</span>
             <div class="lang-dropdown-mount" data-options="en,fr,it,ja,zh" aria-label="Default language"></div>
           </div>

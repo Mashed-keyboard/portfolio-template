@@ -1437,7 +1437,7 @@ function initChaosCursor() {
         transform: translate(-50%, -50%);
         font-size: 30px;
         line-height: 1;
-        filter: drop-shadow(0 0 8px rgba(20, 255, 160, 0.75));
+        filter: drop-shadow(0 0 8px rgba(255, 212, 71, 0.75));
         transition: transform 70ms linear, filter 90ms ease;
         will-change: transform, filter;
       }
@@ -1462,7 +1462,7 @@ function initChaosCursor() {
         transform: translate(-50%, -50%);
         opacity: 1;
         will-change: transform, opacity, filter;
-        text-shadow: 0 0 10px rgba(255, 255, 255, 0.25), 0 0 16px rgba(0, 255, 180, 0.25);
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.25), 0 0 16px rgba(255, 212, 71, 0.25);
       }
 
       .demo-chaos-trail.is-fading {

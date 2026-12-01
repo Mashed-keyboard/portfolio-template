@@ -13,7 +13,7 @@
     </div>
   </div>
   <div class="settings-row settings-row-dropdown" data-setting="language">
-    <div class="settings-row-icon" style="background: linear-gradient(135deg,#11998e,#38ef7d);">🌐</div>
+    <div class="settings-row-icon" style="background: linear-gradient(135deg,#000000,#ffd447);">🌐</div>
     <span class="settings-row-label" data-i18n="settings.language">Language</span>
     <div class="lang-dropdown-mount" data-options="en,fr,it,ja,zh" aria-label="Default language" data-i18n-aria="aria.defaultLanguage"></div>
   </div>
